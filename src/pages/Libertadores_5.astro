@@ -1,0 +1,165 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Palmeiras vs. Liga de Quito: Horario, posibles XI y dónde ver por TV y streaming las semis de la Copa Libertadores";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Palmeiras vs. Liga de Quito: Horario, posibles XI y dónde ver por
+              TV y streaming las semis de la Copa Libertadores
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/DiegoGonzalez.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Diego González</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 30/10/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Palmeiras_Liga.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              <strong>Liga de Quito</strong> se prepara para una histórica revancha
+              por las semifinales de la <strong>Copa Libertadores</strong>
+              cuando deba enfrentar a <strong>Palmeiras</strong>. Una vuelta con
+              confianza para el cuadro ecuatoriano de Fernando Cornejo, tras la <strong
+                >sólida e impresionante victoria en la ida.</strong
+              >
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            ¿Cómo llega Palmeiras ante Liga de Quito?
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              El cuadro brasileño de <strong>Abel Ferreira</strong> se presentará
+              a este partido con el <strong
+                >duro antecedente de la derrota en la ida</strong
+              >, en tierras ecuatorianas, por un histórico
+              <strong>3-0</strong> que se dio únicamente en el primer tiempo.
+            </p>
+            <p>
+              Aquel resultado fue la <strong
+                >segunda caída al hilo para el verdao</strong
+              >, luego del <strong
+                >3-2 sufrido ante Flamengo de Erick Pulgar</strong
+              > por el Brasileirao. Caída que también fue el <strong
+                >fin de cuatro triunfos consecutivos para Palmeiras.</strong
+              >
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              ¿Cómo llega Liga de Quito ante Palmeiras?
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                Por su parte, <strong>Liga de Quito</strong> llega en un presente
+                muy dulce, sobre todo luego del
+                <strong
+                  >histórico triunfo en la ida en el Rodrigo Paz Delgado.</strong
+                >
+              </p>
+              <p>
+                Eso sí, una <strong>victoria que no fue gratis</strong> ya que el
+                técnico del albo, Tiago Nunes, el ex DT de Universidad Católica,
+                lamentó la <strong
+                  >expulsión de uno de sus mejores jugadores</strong
+                >
+                en el partido, <strong>Bryan Ramírez.</strong>
+              </p>
+              <p>
+                De todas formas, un triunfo que <strong
+                  >ratificó el gran presente del elenco universitario</strong
+                > que sumó su <strong
+                  >quinta victoria en los últimos seis juegos</strong
+                >, sumando a un empate.
+              </p>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Posibles formaciones de Palmeiras vs. Liga de Quito
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>– Palmeiras</strong>: Weverton; Khelven, Gustavo Gómez,
+                Murilo, Piquerez; Agustín Giay, Raphael Veiga, Pereira, Felipe
+                Anderson; Vitor Roque, José López.
+              </p>
+              <p>
+                <strong>– Liga de Quito</strong>: Alexander Domínguez; Gian
+                Allala, Ricardo Adé, Richard Mina; José Quintero, Gabriel
+                Villamil, Fernando Cornejo, Carlos Gruezo, Leonel Quiñónez;
+                Lisandro Alzugaray, Michael Estrada.
+              </p>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              ¿A qué hora y dónde ver Palmeiras vs. Liga de Quito?
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p><strong>ESTADIO</strong>: Allianz Parque</p>
+              <p><strong>FECHA</strong>: jueves 30 de octubre</p>
+              <p><strong>ÁRBITRO</strong>: Wilmar Roldán</p>
+              <p><strong>HORA</strong>: 21:30</p>
+              <p><strong>TV</strong>: ESPN</p>
+              <p><strong>STREAMING</strong>: Disney+</p>
+            </div>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

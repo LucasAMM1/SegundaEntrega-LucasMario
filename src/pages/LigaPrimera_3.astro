@@ -1,0 +1,93 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Un título inolvidable: La increíble campaña partido a partido de Coquimbo Unido que lo coronó campeón del fútbol chileno";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Un título inolvidable: La increíble campaña partido a partido de
+              Coquimbo Unido que lo coronó campeón del fútbol chileno
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="/FabianCarvajal.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Fabián Carvajal</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="/CoquimboUnido.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              En una campaña que pasará a la historia fútbol chileno, <strong
+                >Coquimbo Unido</strong
+              > logró lo que hasta ahora se le había resistido, consagrarse <strong
+                >campeón de la Primera División del fútbol chileno</strong
+              > por primera vez en su historia, a falta de cuatro jornadas para el
+              final de torneo.
+            </p>
+            <p>
+              Bajo la dirección de <strong>Esteban Chino González</strong>, el
+              equipo aurinegro completó una temporada de altísimo nivel,
+              mostrando constancia, solidez defensiva y un coraje propio de
+              quienes sueñan con tocar la gloria.
+            </p>
+            <p>
+              A falta de cuatro fechas por disputarse, <strong
+                >Coquimbo Unido</strong
+              > se alzó como un histórico campeón de Liga de Primera, tras alcanzar
+              14 triunfos consecutivos en la segunda mejor racha de la historia de
+              Primera División.
+            </p>
+            <p>
+              Una campaña que quedará en los libros de historia del fútbol
+              nacional. Coquimbo Unido de Esteban González, contra todos los
+              pronósticos, es el monarca indiscutido y va por todos los récords.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+        </main>
+
+        <aside class="lg:col-span-1">
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <FooterComponents />
+</Layout>

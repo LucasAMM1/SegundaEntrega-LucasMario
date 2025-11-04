@@ -1,0 +1,153 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "¿SE LE AGOTA EL CRÉDITO A ÁLVAREZ? LOS PARTIDOS QUE LE QUEDAN A U. DE CHILE EN 2025 TRAS SUMAR TRES DERROTAS AL HILO";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              ¿SE LE AGOTA EL CRÉDITO A ÁLVAREZ? LOS PARTIDOS QUE LE QUEDAN A U.
+              DE CHILE EN 2025 TRAS SUMAR TRES DERROTAS AL HILO
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="/SebastianCornejo.png"
+              alt="Avatar Sebastián Cornejo"
+            />
+            <div>
+              <p class="font-semibold text-white">Sebastián Cornejo</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="/Udechile.png"
+              alt="Jugadores de U. de Chile cabizbajos"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Completó una semana para el olvido. Tras su polémica eliminación
+              en semis de Copa Sudamericana,
+              <strong class="text-white">Universidad de Chile</strong> cayó ante
+              Huachipato y sumó su tercera derrota consecutiva, alejándose del Chile
+              2 a Copa Libertadores del año entrante.
+            </p>
+            <p>
+              El DT <strong class="text-white">Gustavo Álvarez</strong> ha sido muy
+              cuestionado por su planificación, lecturas de partido y baja de nivel
+              tanto colectivo como individual. En medio de un futuro incierto en
+              la banca, el estratega del Romántico Viajero tendrá
+              <strong class="text-white">cinco cruciales partidos</strong> para cerrar
+              la irregular temporada 2025.
+            </p>
+          </div>
+
+          <div class="mt-8">
+            <img
+              class="w-full rounded-lg"
+              src="../../public/GustavoAlvarez_Saludando.png"
+              alt="El DT Gustavo Álvarez saludando"
+            />
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            EL DURO CALENDARIO QUE LE RESTA A U. DE CHILE
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Con tres compromisos de local por delante, U. de Chile se juega su
+              destino internacional para 2026, esperando acabar con su mala
+              racha de cuatro duelos sin poder ganar y recuperarse en la parte
+              alta de la tabla. Con un partido pendiente, los azules están
+              sextos con 42 puntos, a seis del sublíder U. Católica.
+            </p>
+            <p>
+              Ahora los Chunchos deben ponerse al día ante
+              <strong class="text-white">Everton</strong>, misma semana que
+              cerrará recibiendo a
+              <strong class="text-white">Deportes Limache</strong> (ambos en Santa
+              Laura). Y ojo, que
+              <strong class="text-white"
+                >le resta visita a un rival directo como O'Higgins, y recibir al
+                histórico campeón Coquimbo Unido</strong
+              >.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            LOS CINCO PARTIDOS QUE LE QUEDAN A U. DE CHILE
+          </h2>
+
+          <ul
+            class="space-y-3 text-lg leading-relaxed text-slate-200 list-none pl-0"
+          >
+            <li>
+              <strong class="text-white"
+                >Universidad de Chile vs. Everton</strong
+              >
+              – 05/11 a las 17:30 horas – Santa Laura
+            </li>
+            <li>
+              <strong class="text-white"
+                >Universidad de Chile vs. Limache</strong
+              >
+              – 09/11 a las 17:30 horas – Santa Laura
+            </li>
+            <li>
+              <strong class="text-white"
+                >O'Higgins vs. Universidad de Chile</strong
+              >
+              – 22/11 – El Teniente de Rancagua
+            </li>
+            <li>
+              <strong class="text-white"
+                >Universidad de Chile vs. Coquimbo Unido</strong
+              >
+              – 30/11 – Por confirmar
+            </li>
+            <li>
+              <strong class="text-white"
+                >Deportes Iquique vs. Universidad de Chile</strong
+              >
+              – 07/12 – Tierra de Campeones
+            </li>
+          </ul>
+        </main>
+
+        <aside class="lg:col-span-1">
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

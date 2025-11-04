@@ -1,0 +1,105 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const { Destacada_1 } = Astro.props;
+const { LigaPrimera_2 } = Astro.props;
+const { Libertadores_3 } = Astro.props;
+const { Recientes_2 } = Astro.props;
+const { Recientes_5 } = Astro.props;
+---
+
+<aside>
+  <h2
+    class="text-xl font-bold uppercase text-white border-b-4 border-red-600 pb-2 mb-6"
+  >
+    Noticias Destacadas
+  </h2>
+  <div class="flex flex-col space-y-6">
+    <a href="/Destacada_1" class="flex space-x-4 group">
+      <img
+        src="../../public/Udechile.png"
+        alt="U de Chile"
+        class="w-28 h-20 object-cover rounded-md flex-shrink-0 transition-opacity group-hover:opacity-80"
+      />
+      <div>
+        <h3
+          class="text-sm font-medium text-white transition-colors group-hover:text-red-400"
+        >
+          ¿SE LE AGOTA EL CRÉDITO A ÁLVAREZ? LOS PARTIDOS QUE LE QUEDAN A U. DE
+          CHILE EN 2025 TRAS SUMAR TRES DERROTAS AL HILO
+        </h3>
+        <p class="text-xs text-gray-500 mt-1">Sebastián Cornejo - 03/11/2025</p>
+      </div>
+    </a>
+
+    <a href="/LigaPrimera_2" class="flex space-x-4 group">
+      <img
+        src="../../public/MonoSanchez.png"
+        alt="Coquimbo Unido"
+        class="w-28 h-20 object-cover rounded-md flex-shrink-0 transition-opacity group-hover:opacity-80"
+      />
+      <div>
+        <h3
+          class="text-sm font-medium text-white transition-colors group-hover:text-red-400"
+        >
+          El que es campeón festeja como quiere: La foto viral de Diego Mono
+          Sánchez desnudo tras título con Coquimbo Unido
+        </h3>
+        <p class="text-xs text-gray-500 mt-1">Sebastián Cornejo - 03/11/2025</p>
+      </div>
+    </a>
+
+    <a href="/Libertadores_3" class="flex space-x-4 group">
+      <img
+        src="../../public/RacingLibertadores.png"
+        alt="Esteban Paredes"
+        class="w-28 h-20 object-cover rounded-md flex-shrink-0 transition-opacity group-hover:opacity-80"
+      />
+      <div>
+        <h3
+          class="text-sm font-medium text-white transition-colors group-hover:text-red-400"
+        >
+          Siguen culpando a Chile: Prensa argentina criticó decisión de Piero
+          Maza en eliminación de Racing de Libertadores
+        </h3>
+        <p class="text-xs text-gray-500 mt-1">
+          Sebastián Cornejos - 30/10/2025
+        </p>
+      </div>
+    </a>
+
+    <a href="/Recientes_2" class="flex space-x-4 group">
+      <img
+        src="../../public/NicolasCordoba.png"
+        alt=""
+        class="w-28 h-20 object-cover rounded-md flex-shrink-0 transition-opacity group-hover:opacity-80"
+      />
+      <div>
+        <h3
+          class="text-sm font-medium text-white transition-colors group-hover:text-red-400"
+        >
+          Quiebre en La Roja: Nicolás Córdova bajó a uno de sus asistentes y
+          complicó el panorama de Chile en Mundial Sub 17
+        </h3>
+        <p class="text-xs text-gray-500 mt-1">Nicolás Indo - 03/11/2025</p>
+      </div>
+    </a>
+
+    <a href="/Recientes_5" class="flex space-x-4 group">
+      <img
+        src="../../public/Messi_Cristiano.png"
+        alt=""
+        class="w-28 h-20 object-cover rounded-md flex-shrink-0 transition-opacity group-hover:opacity-80"
+      />
+      <div>
+        <h3
+          class="text-sm font-medium text-white transition-colors group-hover:text-red-400"
+        >
+          “No estoy de acuerdo”: Cristiano Ronaldo respondió sin falsa modestia
+          a si Messi es mejor que él
+        </h3>
+        <p class="text-xs text-gray-500 mt-1">Gustavo Bravo - 03/11/2025</p>
+      </div>
+    </a>
+  </div>
+</aside>

@@ -1,0 +1,193 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const { contact } = Astro.props;
+const { about } = Astro.props;
+---
+
+<footer class="bg-slate-900 text-gray-300 font-sans">
+  <div class="container mx-auto px-6 py-10">
+    <div
+      class="flex flex-col lg:flex-row justify-between items-center lg:items-start gap-10"
+    >
+      <!-- Logo + descripción -->
+      <div class="w-6 lg:w-1/3 text-center lg:text-left">
+        <img
+          src="../../public/Logo_PrensaFutbol.png"
+          alt="Prensa Futbol Logo"
+          class="h-20 mx-auto lg:mx-0 mb-4"
+        />
+        <p class="text-sm text-white max-w-sm mx-auto lg:mx-0">
+          No te pierdas ni un segundo de la acción. Sigue todo sobre el fútbol
+          en un solo lugar.
+        </p>
+      </div>
+
+      <!-- Botones contacto -->
+      <div
+        class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto justify-center lg:justify-end"
+      >
+        <a
+          href="/contact"
+          class="flex items-center justify-between bg-[#474a77bd] text-white px-5 py-2 rounded-md hover:bg-[#414264] transition-colors duration-300 w-full sm:w-60"
+        >
+          <span>Formulario de Contacto</span>
+          <span> </span>
+        </a>
+        <a
+          href="/about"
+          class="flex items-center justify-between bg-[#474a77bd] text-white px-5 py-2 rounded-md hover:bg-[#414264] transition-colors duration-300 w-full sm:w-60"
+        >
+          <span>¿Quiénes Somos?</span>
+          <span> </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="flex flex-row flex-wrap gap-3 my-10 justify-center">
+      <!-- YouTube -->
+      <a
+        href="https://www.youtube.com/@prensafutbol_"
+        aria-label="YouTube"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/youtube_logo.png"
+            alt="YouTube"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">YouTube</span>
+      </a>
+
+      <!-- Instagram -->
+      <a
+        href="https://www.instagram.com/prensafutbol.cl"
+        aria-label="Instagram"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/instagram_logo.png"
+            alt="Instagram"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">Instagram</span>
+      </a>
+
+      <!-- Threads -->
+      <a
+        href="https://www.threads.com/@prensafutbol.cl"
+        aria-label="Threads"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/thread_logo.png"
+            alt="Threads"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">Threads</span>
+      </a>
+
+      <!-- WhatsApp -->
+      <a
+        href="https://www.whatsapp.com/channel/0029VaWQXMm47Xe2B96y813G"
+        aria-label="WhatsApp"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/whatsapp_logo.png"
+            alt="WhatsApp"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">WhatsApp</span>
+      </a>
+
+      <!-- TikTok -->
+      <a
+        href="https://www.tiktok.com/@prensafutbol.cl"
+        aria-label="TikTok"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/tiktok_logo.png"
+            alt="TikTok"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">TikTok</span>
+      </a>
+
+      <!-- X -->
+      <a
+        href="https://x.com/prensafutbol"
+        aria-label="X"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/twitter_logo.png"
+            alt="X"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">X</span>
+      </a>
+
+      <!-- Facebook -->
+      <a
+        href="https://www.facebook.com/prensafutbol.cl"
+        aria-label="Facebook"
+        class="flex flex-col items-center justify-center p-3 w-20 h-20 bg-[#303150] rounded-lg hover:bg-[#414264] transition-colors duration-300"
+      >
+        <span
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full ring-1 ring-black/40"
+        >
+          <img
+            src="../../public/facebook_logo.png"
+            alt="Facebook"
+            class="h-5 w-5 object-contain"
+          />
+        </span>
+        <span class="text-white text-xs mt-2">Facebook</span>
+      </a>
+    </div>
+
+    <hr class="border-gray-700" />
+
+    <!-- Derechos reservados -->
+    <div
+      class="flex flex-col sm:flex-row items-center justify-between text-sm text-gray-400 mt-8"
+    >
+      <p class="text-center sm:text-left mb-4 sm:mb-0">
+        ©2025 Todos los derechos reservados.
+      </p>
+      <nav class="flex flex-wrap gap-6 text-sm">
+        <p>Política de Privacidad</p>
+        <p>Términos y Condiciones</p>
+        <p>Política de Cookies</p>
+        <p>Mapa del Sitio</p>
+      </nav>
+    </div>
+  </div>
+</footer>

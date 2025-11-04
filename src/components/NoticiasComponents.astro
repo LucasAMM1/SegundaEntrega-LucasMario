@@ -1,0 +1,267 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const { Destacada_1 } = Astro.props;
+const { Destacada_2 } = Astro.props;
+const { Destacada_3 } = Astro.props;
+const { Destacada_4 } = Astro.props;
+const { Recientes_1 } = Astro.props;
+const { Recientes_2 } = Astro.props;
+const { Recientes_3 } = Astro.props;
+const { Recientes_4 } = Astro.props;
+const { Recientes_5 } = Astro.props;
+const { Recientes_6 } = Astro.props;
+---
+
+<div class="bg-slate-900 text-white p-6 md:p-10">
+  <div class="container mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2">
+        <h2
+          class="text-2xl lg:text-3xl font-bold uppercase text-white mb-6 border-b-2 border-red-600 pb-2 inline-block"
+        >
+          Noticias Destacadas
+        </h2>
+
+        <a href="/Destacada_1" class="block mb-4 group">
+          <div class="relative rounded-lg overflow-hidden h-[400px]">
+            <img
+              src="../../public/Udechile.png"
+              alt="Noticia principal"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+
+            <div class="relative z-10 p-6 flex flex-col justify-end h-full">
+              <h3 class="text-3xl font-bold leading-tight">
+                ¿Se le agota el crédito a Álvarez? Los partidos que le quedan a
+                U. de Chile en 2025 tras sumar tres derrotas al hilo
+              </h3>
+              <div class="flex items-center text-sm mt-3 opacity-90">
+                <img
+                  src="../../public/SebastianCornejo.png"
+                  alt="Sebastián Cornejos"
+                  class="w-6 h-6 rounded-full mr-2 border border-white/50"
+                />
+                <span>Sebastián Cornejo - 02/11/2025</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <a
+            href="/Destacada_2"
+            class="relative block rounded-lg overflow-hidden h-56 group"
+          >
+            <img
+              src="../../public/BrayanCortes.png"
+              alt="Noticia"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+            <div class="relative z-10 p-4 flex flex-col justify-end h-full">
+              <h4 class="font-semibold text-sm leading-tight">
+                “Quiero seguir en Peñarol si es que se da”: Brayan Cortés se
+                olvida de Colo Colo y manifestó su deseo desde Uruguay
+              </h4>
+              <span class="text-xs opacity-80 mt-2"
+                >Sebastián Cornejo - 03/11/2025</span
+              >
+            </div>
+          </a>
+
+          <a
+            href="/Destacada_3"
+            class="relative block rounded-lg overflow-hidden h-56 group"
+          >
+            <img
+              src="../../public/GustavoAlvarez_Saludando.png"
+              alt="Noticia"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+            <div class="relative z-10 p-4 flex flex-col justify-end h-full">
+              <h4 class="font-semibold text-sm leading-tight">
+                La Roja lo espera: Desde la ANFP preparan inminente oferta a la
+                U. de Chile por Gustavo Álvarez
+              </h4>
+              <span class="text-xs opacity-80 mt-2"
+                >Diego González - 03/11/2025</span
+              >
+            </div>
+          </a>
+
+          <a
+            href="/Destacada_4"
+            class="relative block rounded-lg overflow-hidden h-56 group"
+          >
+            <img
+              src="../../public/Brereton_gol.png"
+              alt="Noticia"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+            <div class="relative z-10 p-4 flex flex-col justify-end h-full">
+              <h4 class="font-semibold text-sm leading-tight">
+                Con regreso de Darío Osorio y ratificación de Ben Brereton: La
+                nómina de La Roja para fecha FIFA vs. Rusia y Perú
+              </h4>
+              <span class="text-xs opacity-80 mt-2"
+                >Diego González - 03/11/2025</span
+              >
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-1">
+        <h2
+          class="text-2xl lg:text-3xl font-bold uppercase text-white mb-6 border-b-2 border-red-600 pb-2 inline-block"
+        >
+          Noticias Recientes
+        </h2>
+
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <a href="/Recientes_1">
+              <img
+                src="../../public/Bayern_psg_1.png"
+                alt="Noticia reciente"
+                class="w-30 h-20 object-cover rounded-lg flex-shrink-0"
+              />
+            </a>
+            <div>
+              <a
+                href="/Recientes_1"
+                class="text-sm font-semibold leading-snug hover:text-red-500 transition-colors"
+                >PSG vs. Bayern Múnich: Horario, posibles XI y dónde ver por TV
+                y streaming la Champions League</a
+              >
+              <span class="text-xs opacity-80 mt-1 block"
+                >Fabián Carvajal - 03/11/2025</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a href="/Recientes_2">
+              <img
+                src="../../public/NicolasCordoba.png"
+                alt="Noticia reciente"
+                class="w-36 h-20 object-cover rounded-lg flex-shrink-0"
+              />
+            </a>
+            <div>
+              <a
+                href="/Recientes_2"
+                class="text-sm font-semibold leading-snug hover:text-red-500 transition-colors"
+                >Quiebre en La Roja: Nicolás Córdova bajó a uno de sus
+                asistentes y complicó el panorama de Chile en Mundial Sub 17</a
+              >
+              <span class="text-xs opacity-80 mt-1 block"
+                >Nicolás Indo - 03/11/2025</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a href="/Recientes_3">
+              <img
+                src="../../public/DarioOsorio1.png"
+                alt="Noticia reciente"
+                class="w-30 h-20 object-cover rounded-lg flex-shrink-0"
+              />
+            </a>
+            <div>
+              <a
+                href="/Recientes_3"
+                class="text-sm font-semibold leading-snug hover:text-red-500 transition-colors"
+                >Darío Osorio fue titular en sufrido empate de Midtjylland ante
+                Aarhus por Superliga de Dinamarca</a
+              >
+              <span class="text-xs opacity-80 mt-1 block"
+                >Fabián Carvajal - 03/11/2025</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a href="/Recientes_4">
+              <img
+                src="../../public/Deportistas.png"
+                alt="Noticia reciente"
+                class="w-35 h-20 object-cover rounded-lg flex-shrink-0"
+              />
+            </a>
+            <div>
+              <a
+                href="Recientes_4"
+                class="text-sm font-semibold leading-snug hover:text-red-500 transition-colors"
+                >Se tiñe de dorado: El Team Para Chile sumó dos oro en el
+                atletismo de los Juegos Parapanamericanos Juveniles</a
+              >
+              <span class="text-xs opacity-80 mt-1 block"
+                >Gustavo Bravo - 03/11/2025</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a href="/Recientes_5">
+              <img
+                src="../../public/Messi_Cristiano.png"
+                alt="Noticia reciente"
+                class="w-30 h-20 object-cover rounded-lg flex-shrink-0"
+              />
+            </a>
+            <div>
+              <a
+                href="/Recientes_5"
+                class="text-sm font-semibold leading-snug hover:text-red-500 transition-colors"
+                >“No estoy de acuerdo”: Cristiano Ronaldo respondió sin falsa
+                modestia a si Messi es mejor que él</a
+              >
+              <span class="text-xs opacity-80 mt-1 block"
+                >Gustavo Bravo - 03/11/2025</span
+              >
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <a href="/Recientes_6">
+              <img
+                src="../../public/ChileSub17.png"
+                alt="Noticia reciente"
+                class="w-35 h-20 object-cover rounded-lg flex-shrink-0"
+              />
+            </a>
+            <div>
+              <a
+                href="/Recientes_6"
+                class="text-sm font-semibold leading-snug hover:text-red-500 transition-colors"
+                >Francia vs. Chile: Horario, posibles XI y dónde ver por TV y
+                streaming el debut de La Roja en el Mundial Sub 17</a
+              >
+              <span class="text-xs opacity-80 mt-1 block"
+                >Nicolás Indo - 03/11/2025</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,256 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const { LigaPrimera_1 } = Astro.props;
+const { LigaPrimera_2 } = Astro.props;
+const { LigaPrimera_3 } = Astro.props;
+const { Destacada_1 } = Astro.props;
+const { Libertadores_1 } = Astro.props;
+const { Libertadores_2 } = Astro.props;
+const { Libertadores_4 } = Astro.props;
+const { Libertadores_5 } = Astro.props;
+const { Libertadores_6 } = Astro.props;
+---
+
+<div class="bg-slate-900 text-white p-6 md:p-10">
+  <div class="container mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2">
+        <h2
+          class="text-2xl lg:text-3xl font-bold uppercase text-white mb-6 border-b-2 border-red-600 pb-2 inline-block"
+        >
+          Liga de Primera
+        </h2>
+
+        <a
+          href="/LigaPrimera_1"
+          class="relative block rounded-lg overflow-hidden h-[400px] mb-4 group"
+        >
+          <img
+            src="../../public/ValberHuerta.png"
+            alt="Noticia principal"
+            class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+          >
+          </div>
+          <div class="relative z-10 p-6 flex flex-col justify-between h-full">
+            <div class="flex gap-2"></div>
+            <div>
+              <h3 class="text-3xl font-bold leading-tight">
+                Un retorno marcado por las lesiones: Valber Huerta se retira del
+                fútbol tras rescindir contrato con U. Católica
+              </h3>
+              <div class="flex items-center text-sm mt-3 opacity-90">
+                <img
+                  src="../../public/NicolasIndo.png"
+                  alt="Nicolas Indo"
+                  class="w-6 h-6 rounded-full mr-2 border border-white/50"
+                />
+                <span>Nicolás Indo - 03/11/2025</span>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <a
+            href="LigaPrimera_2"
+            class="relative block rounded-lg overflow-hidden h-56 group"
+          >
+            <img
+              src="../../public/MonoSanchez.png"
+              alt="Noticia"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+            <div class="relative z-10 p-4 flex flex-col justify-end h-full">
+              <h4 class="font-semibold text-sm leading-tight">
+                El que es campeón festeja como quiere: La foto viral de Diego
+                Mono Sánchez desnudo tras título con Coquimbo Unido
+              </h4>
+              <span class="text-xs opacity-80 mt-2"
+                >Sebastián Cornejos - 03/11/2025</span
+              >
+            </div>
+          </a>
+
+          <a
+            href="/Destacada_1"
+            class="relative block rounded-lg overflow-hidden h-56 group"
+          >
+            <img
+              src="../../public/Udechile.png"
+              alt="Noticia"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+            <div class="relative z-10 p-4 flex flex-col justify-end h-full">
+              <h4 class="font-semibold text-sm leading-tight">
+                ¿SE LE AGOTA EL CRÉDITO A ÁLVAREZ? LOS PARTIDOS QUE LE QUEDAN A
+                U. DE CHILE EN 2025 TRAS SUMAR TRES DERROTAS AL HILO
+              </h4>
+              <span class="text-xs opacity-80 mt-2"
+                >Sebastián Cornejos - 02/11/2025</span
+              >
+            </div>
+          </a>
+
+          <a
+            href="/LigaPrimera_3"
+            class="relative block rounded-lg overflow-hidden h-56 group"
+          >
+            <img
+              src="../../public/CoquimboUnido.png"
+              alt="Noticia"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"
+            >
+            </div>
+            <div class="relative z-10 p-4 flex flex-col justify-end h-full">
+              <h4 class="font-semibold text-sm leading-tight">
+                Un título inolvidable: La increíble campaña partido a partido de
+                Coquimbo Unido que lo coronó campeón del fútbol chileno
+              </h4>
+              <span class="text-xs opacity-80 mt-2"
+                >Fabián Carvajal - 03/11/2025</span
+              >
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-1">
+        <h2
+          class="text-2xl lg:text-3xl font-bold uppercase text-white mb-6 border-b-2 border-red-600 pb-2 inline-block"
+        >
+          Libertadores
+        </h2>
+
+        <div class="space-y-5">
+          <a href="/Libertadores_1" class="flex gap-4 group">
+            <img
+              src="../../public/Palmerias_Gol.png"
+              alt="Noticia reciente"
+              class="w-20 h-20 object-cover rounded-lg flex-shrink-0 transition-opacity group-hover:opacity-80"
+            />
+            <div>
+              <h4
+                class="text-sm font-semibold leading-snug group-hover:text-red-500 transition-colors"
+              >
+                ¡Épica remontada! Palmeiras aplastó a liga de quito y se
+                clasificó a la final de copa libertadores 2025
+              </h4>
+              <span class="text-xs opacity-80 mt-1 block"
+                >Nicolás Indo - 30/10/2025</span
+              >
+            </div>
+          </a>
+
+          <a href="/Libertadores_2" class="flex gap-4 group">
+            <img
+              src="../../public/Udechile2.png"
+              alt="Noticia reciente"
+              class="w-20 h-20 object-cover rounded-lg flex-shrink-0 transition-opacity group-hover:opacity-80"
+            />
+            <div>
+              <h4
+                class="text-sm font-semibold leading-snug group-hover:text-red-500 transition-colors"
+              >
+                No solo se juega la gloria deportiva: El millonario monto que
+                recibiría U. de Chile por pasar a la final de la Sudamericana
+              </h4>
+              <span class="text-xs opacity-80 mt-1 block"
+                >Diego González - 30/10/2025</span
+              >
+            </div>
+          </a>
+
+          <a href="/Libertadores_3" class="flex gap-4 group">
+            <img
+              src="../../public/RacingLibertadores.png"
+              alt="Noticia reciente"
+              class="w-20 h-20 object-cover rounded-lg flex-shrink-0 transition-opacity group-hover:opacity-80"
+            />
+            <div>
+              <h4
+                class="text-sm font-semibold leading-snug group-hover:text-red-500 transition-colors"
+              >
+                SIGUEN CULPANDO A CHILE: PRENSA ARGENTINA CRITICÓ DECISIÓN
+                DEL...
+              </h4>
+              <span class="text-xs opacity-80 mt-1 block"
+                >Sebastián Cornejos - 30/10/2025</span
+              >
+            </div>
+          </a>
+
+          <a href="/Libertadores_4" class="flex gap-4 group">
+            <img
+              src="../../public/Racing_Flamengo.png"
+              alt="Noticia reciente"
+              class="w-20 h-20 object-cover rounded-lg flex-shrink-0 transition-opacity group-hover:opacity-80"
+            />
+            <div>
+              <h4
+                class="text-sm font-semibold leading-snug group-hover:text-red-500 transition-colors"
+              >
+                “Incansable, actuación brillante”: Prensa brasileña se rindió
+                ante Erick Pulgar por paso de Flamengo a final de Libertadores
+              </h4>
+              <span class="text-xs opacity-80 mt-1 block"
+                >Sebastián Cornejos - 30/10/2025</span
+              >
+            </div>
+          </a>
+
+          <a href="/Libertadores_5" class="flex gap-4 group">
+            <img
+              src="../../public/Palmeiras_Liga.png"
+              alt="Noticia reciente"
+              class="w-20 h-20 object-cover rounded-lg flex-shrink-0 transition-opacity group-hover:opacity-80"
+            />
+            <div>
+              <h4
+                class="text-sm font-semibold leading-snug group-hover:text-red-500 transition-colors"
+              >
+                PALMEIRAS VS. LIGA DE QUITO: HORARIO, POSIBLES 11 Y DÓNDE VER
+                POR...
+              </h4>
+              <span class="text-xs opacity-80 mt-1 block"
+                >Diego González - 30/10/2025</span
+              >
+            </div>
+          </a>
+
+          <a href="/Libertadores_6" class="flex gap-4 group">
+            <img
+              src="../../public/Racing_Flamengo2.png"
+              alt="Noticia reciente"
+              class="w-20 h-20 object-cover rounded-lg flex-shrink-0 transition-opacity group-hover:opacity-80"
+            />
+            <div>
+              <h4
+                class="text-sm font-semibold leading-snug group-hover:text-red-500 transition-colors"
+              >
+                ERICK PULGAR POR LA SEGUNDA: FLAMENGO ABROCHÓ EL RESULTADO Y...
+              </h4>
+              <span class="text-xs opacity-80 mt-1 block"
+                >Sebastián Muñoz - 30/10/2025</span
+              >
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,126 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Darío Osorio fue titular en sufrido empate de Midtjylland ante Aarhus por Superliga de Dinamarca";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Darío Osorio fue titular en sufrido empate de Midtjylland ante
+              Aarhus por Superliga de Dinamarca
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/FabianCarvajal.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Fabián Carvajal</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/DarioOsorio1.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              En un ajustado partido, el
+              <strong>Midtjylland de Darío Osorio</strong> repartió puntos contra
+              el
+              <strong>Aarhus</strong> por la jornada 14 de la Superliga de Dinamarca,
+              donde el ex
+              <strong>U. de Chile jugó los 90 minutos del encuentro.</strong>
+            </p>
+            <p>
+              Los dirigidos por Mike Tullberg precisaban sumar puntos en este
+              partido, ya que ambos conjuntos pelean directamente por el
+              liderato de la tabla de posiciones, y de haber perdido, el equipo
+              de
+              <strong
+                >Osorio habría restado sus opciones de aspirar al título
+                nacional.</strong
+              >
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Los goles que mantienen al Midtjylland peleando el liderato
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              A pocos minutos de que se adicionara el descuento del primer
+              tiempo,
+              <strong
+                >Tobias Bech abrió la cuenta para la visita en el 35′</strong
+              > tras un perfecto enganche que lo liberó de sus dos marcas para definir
+              con un potente disparo.
+            </p>
+            <p>
+              Mientras se desarrollaba la segunda mitad, hubo un recuento de
+              <strong>cinco amonestados con amarilla,</strong> demostrando las desesperadas
+              medidas del equipo de Darío por evitar que el rival estirara la ventaja.
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Próximos partidos del Midtjylland de Osorio
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                Con este fortuito empate por torneo nacional,
+                <strong>Darío Osorio</strong> y deberá prepararse para recibir al
+                <strong>Celtic por Europa League</strong> el jueves 6 de noviembre
+                a las 14:45 horas.
+              </p>
+              <p>
+                Tres días después se medirán ante el
+                <strong>Randers FC por la fecha 15</strong> de la Superliga Danesa
+                el domingo 9 de noviembre a las 12:00 horas.
+              </p>
+            </div>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

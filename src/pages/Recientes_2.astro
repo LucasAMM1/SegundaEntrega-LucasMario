@@ -1,0 +1,217 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Quiebre en La Roja: Nicolás Córdova bajó a uno de sus asistentes y complicó el panorama de Chile en Mundial Sub 17";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Quiebre en La Roja: Nicolás Córdova bajó a uno de sus asistentes y
+              complicó el panorama de Chile en Mundial Sub 17
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/NicolasIndo.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Nicolás Indo</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/NicolasCordoba.png"
+              alt="Brayan Cortes celebrando"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Chile se prepara para un nuevo desafío en el ámbito futbolístico
+              con la participación en la Copa del Mundo Sub 17.
+            </p>
+            <p>
+              En esta ocasión,
+              <strong
+                >La Roja buscará redimirse luego de su desempeño en el Mundial
+                Sub 20</strong
+              >, donde las expectativas no fueron cumplidas y el equipo fue
+              eliminado en octavos de final tras ganar solo un partido de
+              cuatro.
+            </p>
+            <p>
+              <strong>Nicolás Córdova</strong>, quien estuvo a cargo del equipo
+              Sub 20,
+              <strong
+                >fue duramente cuestionado por su labor y sus explicaciones ante
+                los medios de comunicación.</strong
+              >
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Seba Miranda el DT a cargo de la Sub 17
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              En esta nueva etapa, para la Copa del Mundo Sub 17, el entrenador
+              Sebastián Miranda tomará las riendas del equipo.
+            </p>
+            <p>
+              Miranda, histórico defensor de Unión Española y mano derecha de
+              Córdova, es una figura importante en el proyecto de las
+              selecciones juveniles chilenas y será observado de cerca durante
+              el torneo.
+            </p>
+            <div>
+              <img
+                class="w-full rounded-lg"
+                src="../../public/SebaMiranda.png"
+                alt="Brayan Cortes celebrando"
+              />
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Nicolás Córdova dejó la polémica previo al debut de La Roja
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>Ariel Leporati</strong>, ayudante técnico clave de
+                Sebastián Miranda,
+                <strong>fue marginado de la delegación</strong> hace una semana y
+                media sin explicaciones públicas.
+              </p>
+              <p>
+                La ausencia de Leporati en Qatar no es casual ni administrativa,
+                sino el resultado de una
+                <strong>ruptura con Nicolás Córdova</strong> que se gestó durante
+                el Mundial Sub 20 jugado en Chile hace semanas.
+              </p>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Por diferencias con Nicolás Córdova
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                Según reveló el periodista
+                <strong>Juan Cristóbal Guarello</strong>, en su programa
+                <strong>“La Hora de King Kong”</strong>, fuentes cercanas al
+                entorno de Leporati indican que la verdadera razón fue una
+                ruptura profunda ocurrida durante el Mundial Sub 20 jugado en
+                territorio chileno.
+              </p>
+              <p>
+                “Las sospechas se confirmaron cuando la delegación viajó hace
+                una semana y media para jugar el Mundial y Ariel Leporati no
+                figuraba. Lo habían bajado”, confirmó Guarello programa.
+              </p>
+              <p>
+                La raíz del conflicto son
+                <strong
+                  >diferencias en las propuestas técnicas de Leporati y Córdova</strong
+                > durante el Mundial Sub 20 que se disputó en Chile.
+              </p>
+            </div>
+
+            <div>
+              <img
+                class="w-full rounded-lg"
+                src="../../public/NicolasCordova2.png"
+                alt="Brayan Cortes celebrando"
+              />
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              “La relación con Córdova se rompió”
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>“Todos los apuntes técnicos</strong>, entre ellos
+                algunos cambios en el equipo, tan bien recibidos por Córdova en
+                el Sudamericano, <strong>fueron rechazados en el Mundial</strong
+                >. Hubo un cortocircuito total y
+                <strong>la relación se rompió“,</strong>
+                reveló Juan Cristóbal Guarello.
+              </p>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              ¿Afectará la ausencia de Leporati en La Roja Sub 17?
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>La marginalización de Leporati</strong> días antes del viaje
+                a Qatar
+                <strong>genera un impacto</strong> sobre la delegación chilena.
+              </p>
+              <p>
+                El ex ayudante de Córdova es quien
+                <strong
+                  >ha llevado gran parte del proceso de esta selección, conoce a
+                  los jugadores desde que son sub 15</strong
+                > y les dio una dinámica de juego que después continuó con Sebastián
+                Miranda.
+              </p>
+            </div>
+
+            <div>
+              <img
+                class="w-full rounded-lg"
+                src="../../public/ChileSub17.png"
+                alt="Brayan Cortes celebrando"
+              />
+            </div>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

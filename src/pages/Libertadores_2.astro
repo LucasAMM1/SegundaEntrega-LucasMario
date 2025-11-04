@@ -1,0 +1,169 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "No solo se juega la gloria deportiva: El millonario monto que recibiría U. de Chile por pasar a la final de la Sudamericana";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              No solo se juega la gloria deportiva: El millonario monto que
+              recibiría U. de Chile por pasar a la final de la Sudamericana
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/DiegoGonzalez.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Diego González</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 30/10/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Udechile2.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              <strong>Universidad de Chile</strong> se encuentra ad portas de uno
+              de sus partidos más importantes del 2025, cuando visite a <strong
+                >Lanús</strong
+              > por la <strong
+                >semifinal revancha de la Copa Sudamericana</strong
+              >. Un choque importantísimo no solo en lo deportivo, sino también
+              en lo económico.
+            </p>
+            <p>
+              Tras varios años de inconsistencias, en algunos de ellos donde
+              incluso luchó por no descender,
+              <strong
+                >Universidad de Chile no solo volvió a la Copa Libertadores</strong
+              > luego de cuatro años de ausencia, sino que también <strong
+                >directo a una fase de grupos tras siete años sin jugarla</strong
+              >.
+            </p>
+            <p>
+              A pesar de no avanzar de fase de grupos, <strong
+                >los azules realizaron una digna primera fase con tres victorias
+                y un empate</strong
+              > (10 pts) y fueron relegados a la <strong
+                >Copa Sudamericana</strong
+              > tras finalizar en el tercer puesto.
+            </p>
+            <p>
+              Una buena primera fase que, a pesar de no haber logrado el
+              objetivo en cancha, <strong
+                >dejó casi un millón de dólares en premios solo por los partidos
+                ganados.</strong
+              >
+            </p>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Udechile3.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            El camino de U. de Chile en Copa Sudamericana
+          </h2>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              En esta oportunidad, los azules también rompieron una larga sequía
+              y
+              <strong
+                >volvieron a jugar la Sudamericana tras ocho años de ausencia</strong
+              >. Relegado a la segunda mitad de la gloria, la U comenzó desde la
+              fase clasificatoria.
+            </p>
+            <p>
+              De la mano de Gustavo Álvarez, <strong
+                >el Romántico Viajero sorprendió y realizó (hasta el momento) su
+                mejor campaña histórica del torneo tras el título del 2011.</strong
+              >
+            </p>
+            <p>
+              Luego de dejar en el camino a <strong>Guaraní</strong>, la U. de
+              Chile hizo lo propio contra <strong
+                >Independiente de Avellaneda</strong
+              >, en una llave con mucha polémica y luego ante <strong
+                >Alianza Lima</strong
+              > en semifinales. Todo esto para quedar frente a <strong
+                >Lanús</strong
+              > de Argentina.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Los premios económicos de U. de Chile en Copa Sudamericana
+          </h2>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Un torneo que no solo ha dejado buenas sensaciones en lo
+              deportivo, <strong>sino que también en lo económico</strong> ya que,
+              sumado a los <strong>premios obtenidos en Libertadores</strong> y los
+              montos recibidos por avanzar de fase en la <strong
+                >Sudamericana</strong
+              >, la U acumula hasta semifinales un pozo de <strong
+                >USD 6.590.000.</strong
+              >
+            </p>
+            <p>
+              Sin embargo, no es todo ya que, <strong
+                >en caso de realizar la épica en La Fortaleza granate y dar el
+                gran paso a la final</strong
+              >, Universidad de Chile asegurará a aquel monto la increíble suma
+              de al menos <strong>dos millones de dólares</strong>, que es el
+              monto mínimo ofrecido por <strong>Conmebol</strong> para el club <strong
+                >subcampeón del torneo.</strong
+              >
+            </p>
+          </div>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+        </main>
+
+        <aside class="lg:col-span-1">
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

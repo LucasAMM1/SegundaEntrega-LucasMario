@@ -1,0 +1,141 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Francia vs. Chile: Horario, posibles XI y dónde ver por TV y streaming el debut de La Roja en el Mundial Sub 17";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Francia vs. Chile: Horario, posibles XI y dónde ver por TV y
+              streaming el debut de La Roja en el Mundial Sub 17
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/NicolasIndo.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Nicolás Indo</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/ChileSub17.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              La Roja se prepara para su debut en el <strong>
+                Mundial Sub 17 de Qatar 2025</strong
+              >. Chile es parte del Grupo K, junto a Francia, Canadá y Uganda y
+              tendrá su estreno este miércoles 5 de noviembre.
+            </p>
+            <p>
+              La selección chilena hará su estreno este miércoles a las 12:45
+              horas de nuestro país, enfrentando a Francia en el complejo
+              deportivo Aspire Zone de Doha.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Formato del Mundial Sub 17 2025
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Recordar que este Mundial adopta un nuevo formato con <strong
+                >48 equipos</strong
+              >, a diferencia de la edición de 2023 con 24 selecciones.
+            </p>
+            <p>
+              Los elencos participantes están divididos en 12 grupos de cuatro,
+              donde <strong
+                >avanzan a dieciseisavos de final los dos primeros de cada
+                serie, junto con los ocho mejores terceros</strong
+              >. A partir de los dieciseisavos el torneo se disputa en formato
+              de eliminatorias.
+            </p>
+
+            <div>
+              <img
+                class="w-full rounded-lg"
+                src="../../public/ChileSub17_2.png"
+                alt="Dario Osorio Gol"
+              />
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Posible formación de Chile ante Francia
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>Chile Sub 17</strong>: Vicente Villegas; Martin Jiménez,
+                Matías Orellana, Bruno Torres, Alonso Olguín; Sebastián Vargas,
+                Nicolás Pérez, Antonio Riquelme; Zidane Yáñez, Yastin Cuevas y
+                Ian Alegría.
+              </p>
+              <p>
+                <strong>DT</strong>: Sebastián Miranda.
+              </p>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Horario y dónde ver a Chile vs. Francia en Mundial Sub 17
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p><strong>Estadio:</strong> Aspire Zone Complex, en Doha</p>
+              <p><strong>Fecha:</strong> Miércoles 5 de noviembre</p>
+              <p><strong>Hora:</strong> 12:45 horas</p>
+              <p><strong>TV:</strong> Chilevisión</p>
+              <p>
+                <strong>Streaming:</strong> www.chilevision.cl y la App MiCHV
+              </p>
+            </div>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

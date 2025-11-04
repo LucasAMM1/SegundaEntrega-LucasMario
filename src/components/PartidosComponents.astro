@@ -1,0 +1,23 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+import FutbolCLComponents from "./FutbolCLComponents.astro";
+import PremierComponents from "./PremierComponents.astro";
+import SeriaAComponents from "./SeriaAComponents.astro";
+import LaLigaComponents from "./LaLigaComponents.astro";
+---
+
+<section class="py-12 bg-slate-900">
+  <div class="container mx-auto px-6">
+    <h2
+      class="text-2xl lg:text-3xl font-bold uppercase text-white mb-6 border-b-2 border-red-600 pb-2 inline-block"
+    >
+      Próximos Partidos
+    </h2>
+
+    <FutbolCLComponents />
+    <PremierComponents />
+    <SeriaAComponents />
+    <LaLigaComponents />
+  </div>
+</section>

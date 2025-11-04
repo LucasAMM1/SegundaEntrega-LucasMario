@@ -1,0 +1,124 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Siguen culpando a Chile: Prensa argentina criticó decisión de Piero Maza en eliminación de Racing de Libertadores";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Siguen culpando a Chile: Prensa argentina criticó decisión de
+              Piero Maza en eliminación de Racing de Libertadores
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/SebastianCornejo.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Sebastián Cornejos</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 30/10/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/RacingLibertadores.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Se acabó el sueño de Gustavos Costas y los suyos. <strong
+                >Racing</strong
+              > fue incapaz de superar en casa a Flamengo, empató sin goles y fue
+              eliminado en semifinales de Copa Libertadores.
+              <strong>Piero Maza</strong> fue el encargado de impartit justicia,
+              pero tuvo una vez más un rendimiento criticado.
+            </p>
+            <p>
+              El árbitro chileno, quien había sido horas antes nominado a mejor
+              réferi del mundo, mostró polémicas tarjetas rojas y tomó una
+              decisión que fue muy criticado al otro lado de la cordillera.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Prensa argentina y su queja con Piero Maza
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Además de su polémica expulsión a Marcos Rojo que acabó anulando
+              tras ir al VAR, Piero Maza ha estado siendo cuestionado por el
+              poco tiempo adicional que dio en el segundo lapso.
+            </p>
+            <p>
+              El medio Diario Olé lanzó una publicación <strong
+                >criticando al árbitro chileno por agregar solo seis minutos de
+                descuento</strong
+              >, donde exigieron al menos que diera 10′. No solo eso, también <strong
+                >se quejaron de que pitó el final del partido al 95:43</strong
+              >, antes que se cumplieran los seis.
+            </p>
+            <p>
+              Si bien fue un mal arbitraje de Piero Maza, Flamengo se mostró
+              siempre muy ordenado y a la Academia se le fueron acabando las
+              ideas, tan así que su imprecisión en el tiempo de descuento hacia
+              difícil que anotara para forzar los penales.
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              ¿Cuándo es la final de Copa Libertadores?
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                Con Racing eliminado y el Fla de Erick Pulgar como primer
+                finalista, ahora los brasileños esperan rival de la llave que
+                Liga de Quito le gana 3-0 a Palmeiras. <strong
+                  >La gran final de Libertadores 2025 será el sábado 29 de
+                  noviembre en Lima.</strong
+                >
+              </p>
+            </div>
+          </div>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+        </main>
+
+        <aside class="lg:col-span-1">
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

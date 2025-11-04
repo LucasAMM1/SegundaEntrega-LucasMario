@@ -1,0 +1,84 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+const pageTitle = "¿Quiénes somos? - PrensaFutbol";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <section class="relative py-16 md:py-24 bg-slate-800">
+    <div class="container mx-auto px-4 md:px-8 text-white">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <div class="flex items-center mb-6">
+            <img
+              src="../../public/Logo_icon.png"
+              alt="Logo Quiénes Somos"
+              class="w-10 h-10 mr-3"
+            />
+            <h2 class="text-3xl md:text-4xl font-bold uppercase">
+              ¿QUIÉNES SOMOS?
+            </h2>
+          </div>
+          <p class="text-lg leading-relaxed mb-4 text-gray-300">
+            Desde el 2005, PrensaFútbol es pionero en la información y análisis
+            futbolístico, situándose como un gran referente para los fanáticos
+            del deporte y las apuestas deportivas.
+          </p>
+          <p class="text-lg leading-relaxed text-gray-300">
+            Vivimos y respiramos fútbol para compartir contigo nuestra pasión
+            por los deportes y las apuestas. Con dos décadas de experiencia, te
+            brindamos la mejor información las 24 horas.
+          </p>
+
+          <div class="mt-12">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-6">
+              NUESTRO <span class="text-yellow-500">LEMA</span>
+            </h2>
+            <p class="text-lg leading-relaxed mb-4 text-gray-300">
+              Vivimos y respiramos fútbol para compartir contigo nuestra pasión
+              por los deportes y las apuestas.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-300">
+              El equipo editorial de PrensaFútbol no descansa para brindarte la
+              mejor información del mundo del fútbol las 24 horas, para que así
+              te informes, disfrutes tu pasión y puedas apostar con confianza.
+            </p>
+          </div>
+
+          <div class="mt-12">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-6">
+              REDES SOCIALES <span class="text-yellow-500"
+                >CON INFORMACIÓN Y ENTRETENCIÓN</span
+              >
+            </h2>
+            <p class="text-lg leading-relaxed mb-4 text-gray-300">
+              Además de nuestro sitio web, en redes sociales ofrecemos contenido
+              exclusivo para los aficionados al deporte y las apuestas. Con una
+              cobertura multiplataforma, PrensaFútbol te asegura que siempre
+              estés conectado.
+            </p>
+            <p class="text-lg leading-relaxed mb-4 text-gray-300">
+              PrensaFútbol te entrega la mejor información, el análisis más
+              completo y la orientación que buscas sobre deportes y apuestas.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-300">
+              Síguenos en las redes sociales:
+            </p>
+          </div>
+        </div>
+
+        {}
+        <div class="hidden lg:block">
+          {}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FooterComponents />
+</Layout>

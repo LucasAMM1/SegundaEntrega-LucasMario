@@ -1,0 +1,41 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const { index } = Astro.props;
+---
+
+<header class="bg-slate-900 text-gray-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <div class="flex items-center">
+        <a href="/" class="flex-shrink-0">
+          <img
+            class="h-12 w-18"
+            src="../../public/Logo_PrensaFutbol.png"
+            alt="Logo"
+          />
+        </a>
+
+        <nav class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-4">
+            <a
+              href="/"
+              class="text-gray-400 hover:text-white px-3 py-2 rounded-md text-1x1 font-bold"
+              >Inicio</a
+            >
+            <a
+              href="/"
+              class="text-gray-400 hover:text-white px-3 py-2 rounded-md text-1x1 font-bold"
+              >Partidos</a
+            >
+            <a
+              href="/"
+              class="text-gray-400 hover:text-white px-3 py-2 rounded-md text-1x1 font-bold"
+              >Contacto</a
+            >
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>

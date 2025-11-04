@@ -1,0 +1,164 @@
+---
+import Layout from "../layouts/Layout.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle = "Contáctanos - PrensaFutbol";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div
+    class="relative overflow-hidden bg-slate-800 text-white py-16 px-8 md:px-12 lg:px-16"
+  >
+    <div
+      class="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 rounded-full filter blur-3xl opacity-60"
+      aria-hidden="true"
+    >
+    </div>
+
+    <div
+      class="absolute top-0 right-0 w-1/2 h-full opacity-10"
+      aria-hidden="true"
+    >
+    </div>
+
+    <div
+      class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center max-w-7xl mx-auto"
+    >
+      <div class="flex flex-col justify-center">
+        <h2 class="text-4xl lg:text-5xl font-extrabold uppercase mb-6">
+          Contáctanos
+        </h2>
+
+        <p class="text-lg lg:text-xl font-bold uppercase mb-4">
+          Por favor, completa el siguiente formulario para recibir información
+          sobre nuestros servicios.
+        </p>
+
+        <p class="text-lg lg:text-xl font-bold uppercase mb-10">
+          No dudes en incluir cualquier detalle relevante.
+        </p>
+
+        <div>
+          <div class="text-gray-500 italic">
+            <img
+              src="../../public/Logo_Prensafutbol.png"
+              alt="Logo sin letras"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <form action="#" method="POST" class="space-y-6">
+          <div>
+            <label for="motivo" class="block text-sm font-bold text-white mb-2">
+              Motivo del contacto
+            </label>
+            <select
+              id="motivo"
+              name="motivo"
+              required
+              class="w-full bg-white text-gray-900 invalid:text-gray-500 rounded-md p-3 border-0 focus:outline-none focus:ring-2 focus:ring-[#ce1228]"
+            >
+              <option value="" disabled selected
+                >Selecciona una categoría</option
+              >
+              <option value="publicidad">Publicidad</option>
+              <option value="prensa">Prensa</option>
+              <option value="general">Consulta General</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="nombre" class="block text-sm font-bold text-white mb-2">
+              Nombre completo
+            </label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Tú nombre completo"
+              required
+              class="w-full bg-white text-gray-900 rounded-md p-3 border-0 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#ce1228]"
+            />
+          </div>
+
+          <div>
+            <label for="marca" class="block text-sm font-bold text-white mb-2">
+              Nombre de la Marca (opcional)
+            </label>
+            <input
+              type="text"
+              id="marca"
+              name="marca"
+              placeholder="Nombre de la empresa o marca"
+              class="w-full bg-white text-gray-900 rounded-md p-3 border-0 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#ce1228]"
+            />
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-bold text-white mb-2">
+              Dirección de correo electrónico
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="xxxx@xxxx.com"
+              required
+              class="w-full bg-white text-gray-900 rounded-md p-3 border-0 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#ce1228]"
+            />
+          </div>
+
+          <div>
+            <label for="asunto" class="block text-sm font-bold text-white mb-2">
+              Título del Mensaje
+            </label>
+            <input
+              type="text"
+              id="asunto"
+              name="asunto"
+              placeholder="Asunto del Mensaje"
+              required
+              class="w-full bg-white text-gray-900 rounded-md p-3 border-0 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#ce1228]"
+            />
+          </div>
+
+          <div>
+            <label
+              for="mensaje"
+              class="block text-sm font-bold text-white mb-2"
+            >
+              Mensaje
+            </label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="6"
+              placeholder="Cuéntanos cómo podemos ayudarte"
+              required
+              class="w-full bg-white text-gray-900 rounded-md p-3 border-0 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#ce1228]"
+            ></textarea>
+          </div>
+
+          <div>
+            <button
+              type="submit"
+              class="w-full bg-[#ce1228] text-white font-bold py-3 px-6 rounded-md hover:bg-[#a90f20] transition-colors focus:outline-none focus:ring-2 focus:ring-[#ce1228] focus:ring-offset-2 focus:ring-offset-[#1e1b24]"
+            >
+              Enviar
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <FooterComponents />
+</Layout>

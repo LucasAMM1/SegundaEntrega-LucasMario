@@ -1,0 +1,113 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "“Quiero seguir en Peñarol si es que se da”: Brayan Cortés se olvida de Colo Colo y manifestó su deseo desde Uruguay";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              “Quiero seguir en Peñarol si es que se da”: Brayan Cortés se
+              olvida de Colo Colo y manifestó su deseo desde Uruguay
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/SebastianCornejo.png"
+              alt="Avatar Sebastián Cornejo"
+            />
+            <div>
+              <p class="font-semibold text-white">Sebastián Cornejo</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/BrayanCortes.png"
+              alt="Brayan Cortes celebrando"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              En un gran cierre de año tras difícil temporada,
+              <strong>Brayan Cortés</strong> gritó campeón del Clausura de Uruguay
+              con <strong>Peñarol.</strong> El Arquero chileno levantó sus segundo
+              título con la camiseta del Manya, sumando bonos para quedarse de cara
+              el 2026.
+            </p>
+            <p>
+              <strong>El Indio se encuentra a préstamo desde Colo Colo</strong>,
+              pero con una opción de compra de alrededor de 1,2 millones de
+              dólares. El propio jugador manifestó su deseo respecto al futuro.
+            </p>
+          </div>
+
+          <div class="mt-8">
+            <img
+              class="w-full rounded-lg"
+              src="../../public/BrayanAtajando.png"
+              alt="Brayan cortes con la pelota"
+            />
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            BRAYAN CORTÉS QUIERE QUEDARSE EN PEÑAROL
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              <strong>"Quiero seguir acá si es que se da,"</strong> eso se verá en
+              su momento. <strong
+                >Estoy muy tranquilo y feliz en esto momemntos , vivo el día a
+                día, quiero vivirlo así"</strong
+              >, señaló Brayan Cortés a ESPN Uruguay.
+            </p>
+            <p>
+              Sobre la misma línea, el golero iquiqueño complementó que “después
+              se hablarán de los temas, pero estoy muy feliz en Peñarol y mi
+              familia está bien. <strong
+                >Esperemos que eso se esté viendo reflejado dentro de la
+                cancha”.</strong
+              >
+            </p>
+            <p>
+              La última palabra la tendrán los Carboneros, que buscarán negociar
+              con Colo Colo alguna chance de comprar a Brayan Cortés por un
+              precio inferior al acordado en la cesión. Ya levantó títulos en el
+              gigante charrúa y es titular indiscutido, además que ya expresó su
+              deseo de seguir.
+            </p>
+          </div>
+        </main>
+
+        <aside class="lg:col-span-1">
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

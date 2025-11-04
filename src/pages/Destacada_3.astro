@@ -1,0 +1,163 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "La Roja lo espera: Desde la ANFP preparan inminente oferta a la U. de Chile por Gustavo Álvarez";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              La Roja lo espera: Desde la ANFP preparan inminente oferta a la U.
+              de Chile por Gustavo Álvarez
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/DiegoGonzalez.png"
+              alt="Avatar Diego González"
+            />
+            <div>
+              <p class="font-semibold text-white">Diego González</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/GustavoAlvarez_Saludando.png"
+              alt="Brayan Cortes celebrando"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              <strong>Universidad de Chile</strong> dejó ir una gran chance de mantenerse
+              firme en la lucha por el cupo de Chile 2 a la Copa Libertadores, luego
+              de su <strong> agónica derrota frente a Huachipato</strong> por la
+              Liga de Primera. Una caída que acrecentó las dudas no solo en el equipo,
+              sino <strong> también a nivel dirigencial.</strong>
+            </p>
+            <p>
+              Esto, luego de que surgiera con más fuerza el rumor de una
+              <strong
+                >posible partida del estratega de los azules, Gustavo Álvarez,</strong
+              > quien estaría a la espera de una oferta nada menos que de la <strong
+                >ANFP</strong
+              >
+              para dirigir a la <strong>selección chilena.</strong>
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Posible salida de Álvarez de la U. de Chile mantiene alerta a la
+            ANFP
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Así lo informó el comunicador y especializado en el mercado de
+              fichajes,
+              <strong>Renzo Luvecce</strong>, quien informó un acercamiento de
+              posiciones, tanto del DT de querer dar un salto en su carrera,
+              como de la ANFP de ir a por un adiestrador para el proceso 2026.
+            </p>
+            <p>
+              <strong
+                >“Gustavo Álvarez ha ido dando señales de una posible salida</strong
+              >, con la participación terminada en Copa Sudamericana”, comentó
+              el periodista, quien agregó que <strong
+                >“su ciclo estaría cumplido con la Universidad de Chile</strong
+              > y que hará lo posible para obtener el cupo de Chile 2 o ir como Chile
+              3”.
+            </p>
+            <p>
+              La última palabra la tendrán los Carboneros, que buscarán negociar
+              con Colo Colo alguna chance de comprar a Brayan Cortés por un
+              precio inferior al acordado en la cesión. Ya levantó títulos en el
+              gigante charrúa y es titular indiscutido, además que ya expresó su
+              deseo de seguir.
+            </p>
+            <p>
+              En esa línea, Luvecce añadió que “Si la U se mueve, podría cambiar
+              de opinión, <strong
+                >pero desde su entorno me indican que al técnico le gustaría dar
+                un salto</strong
+              >, aunque aún no llegan ofertas concretas a su puerta”.
+            </p>
+            <p>
+              No obstante, sí dejó en claro que desde la entidad presidida por
+              Pablo Milad están dispuestos a ir y negociar con los azules por el
+              técnico argentino que mantiene contrato vigente hasta fines del
+              2026.
+            </p>
+            <p>
+              “Vuelvo a insistir <strong
+                >desde la ANFP lo llamarán para negociar y que pueda dirigir en
+                la Selección Chilena</strong
+              > adulta, aunque en La Roja no están apurados”.
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              ¿Qué le resta a U. de Chile en Liga de Primera?
+            </h2>
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                A falta de cuatro fechas para el término del torneo, pero con un
+                partido más pendiente, <strong
+                  >los azules marchan en la sexta posición con 42 unidades</strong
+                >, a cuatro de distancia Colo Colo que está octavo, fuera de
+                puestos internacionales, y a <strong>cinco de O’Higgins</strong
+                >, tercero con 47 puntos y por el momento con el <strong
+                  >cupo a Chile 3 de la Libertadores.</strong
+                >
+              </p>
+              <p>
+                De cara al cierre del torneo, <strong
+                  >a la U. de Chile le restan cinco encuentros</strong
+                >, con <strong>Everton</strong> como próximo rival por la pendiente
+                fecha 21.
+              </p>
+              <p>
+                Tras el encuentro ante los Ruleteros, los azules deberán recibir
+                a
+                <strong>Limache</strong>, visitar a <strong>O’Higgins</strong>,
+                de local contra <strong>Coquimbo Unido</strong>
+                y en el cierre como forastero ante <strong
+                  >Deportes Iquique.</strong
+                >
+              </p>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

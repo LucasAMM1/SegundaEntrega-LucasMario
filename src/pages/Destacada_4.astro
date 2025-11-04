@@ -1,0 +1,126 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Con regreso de Darío Osorio y ratificación de Ben Brereton: La nómina de La Roja para fecha FIFA vs. Rusia y Perú";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Con regreso de Darío Osorio y ratificación de Ben Brereton: La
+              nómina de La Roja para fecha FIFA vs. Rusia y Perú
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/SebastianCornejo.png"
+              alt="Avatar Sebastian Cornejo"
+            />
+            <div>
+              <p class="font-semibold text-white">Diego González</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Brereton_gol.png"
+              alt="Brayan Cortes celebrando"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Nueva fecha FIFA, pero esta vez con otro seleccionador en la
+              banca. Durante noviembre, <strong>Chile</strong> afrontará dos partidos
+              amistosos en Rusia, ante la selección local y contra Perú, quien precisamente
+              fue el último rival y al que venció 2-1 en La Florida.
+            </p>
+            <p>
+              Con Nicolás Córdova nuevamente como su DT, se dio a conocer la
+              nómina de La Roja para los dos amistosos en territorio ruso. En
+              ella fue ratificado
+              <strong>Ben Brereton Díaz</strong>, quien volvió al gol ante La
+              Bicolor con anotación clave.
+            </p>
+          </div>
+
+          <div>
+            <img
+              class="w-1000 rounded-lg"
+              src="../../public/Brereton_gol2.png"
+              alt="Brayan Cortes celebrando"
+            />
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Darío Osorio volvió a La Roja
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Luego de dejar atrás su lesión y agarrar otra vez regularidad en
+              Midtjylland de Dinamarca, Darío Osorio volvió a la convocatoria de
+              la selección chilena, esperando demostrar su nivel en Europa y
+              poder ganarse un espacio en el XI titular.
+            </p>
+            <p>
+              El resto de la lista de La Roja no trajo mayores sorpresas, pero
+              si los llamados al arquero Sebastián Mella y el volante Agustín
+              Arce, ambos desde el Mundial Sub 20 con Córdova. De los
+              principales nombres del extranjero, están Iván Román, Gabriel
+              Suazo, Marcelino Núñez y Gonzalo Tapia.
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              La nómina completa de Chile
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img
+                  src="../../public/Nomina1.png"
+                  alt="Parte 1 de la Nómina de Chile"
+                  class="w-full h-auto rounded-lg shadow-md"
+                />
+                <img
+                  src="../../public/Nomina2.png"
+                  alt="Parte 2 de la Nómina de Chile"
+                  class="w-full h-auto rounded-lg shadow-md"
+                />
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

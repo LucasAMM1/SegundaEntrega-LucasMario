@@ -1,0 +1,147 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Erick Pulgar por la segunda: Flamengo aguantó el resultado y eliminó a Racing para avanzar a la final de Copa Libertadores";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Erick Pulgar por la segunda: Flamengo aguantó el resultado y
+              eliminó a Racing para avanzar a la final de Copa Libertadores
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/Sebastian_Muñoz.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Sebastián Muñoz</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 29/10/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Racing_Flamengo2.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              <strong
+                >Racing Club recibió a Flamengo con un notable recibimiento en
+                el duelo de vuelta en la semifinal de la Copa Libertadores 2025</strong
+              >. Los hinchas de la Academia repletaron El Cilindro para una
+              fiesta que no terminó bien.
+            </p>
+            <p>
+              El <strong
+                >Fla venía con una leve pero muy importante ventaja tras ganar
+                la ida</strong
+              > por la cuenta mínima. Dicho resultado le sirivió a los de Luís Filipe
+              para asegurar el global y sellar su pase a la <strong
+                >gran final de la Copa Libertadores 2025.</strong
+              >
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Cambeses y Rossi fueron claves en el empate entre Flamengo y Racing
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Una primera mitad muy peleada y llamativa fue la que tuvieron
+              Racing y Flamengo, donde las accions más claras las evitaron los
+              porteros de ambos clubes.
+            </p>
+            <p>
+              <strong
+                >Facundo Cambeses evitó que Flamengo se pusiera en ventaja</strong
+              > en reiteradas ocasiones luego de sus dos brillantes tapadas. Mientras
+              que <strong>Agustín Rossi no se quedó atrás</strong> y dejó el <strong
+                >arco en cero</strong
+              > para avanzar a la final.
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              La expulsión de Plata condionó a Flamengo
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              Al minuto 56′, <strong
+                >Piero Maza decidió expulsar a Gonzalo Plata</strong
+              >. El atacante de Flamengo agredió sin balón a Marcos Rojo y se
+              fue a las duchas. El Mengao quedó con uno menos y no pudo generar
+              más ataque, <strong>pero aguantó el arco en cero.</strong>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Erick Pulgar va por la segunda Libertadores
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong></strong>Erick Pulgar fue titular y jugó todo el partido
+                en un duelo clave para el volante chileno que buscará su segundo
+                título en el <strong
+                  >certamen con el Mengao tras obtener la edición en 2022.</strong
+                >
+              </p>
+            </div>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            ¿Cuál será el rival de Flamengo en la final de Libertadores?
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            Tras dejar en el camino a Racing, <strong
+              >Flamengo deberá esperar rival del ganador entre la llave de Liga
+              de Quito (3) y Palmeiras (0)</strong
+            > que se jugará este juves 30/10.
+          </div>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+        </main>
+
+        <aside class="lg:col-span-1">
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

@@ -1,0 +1,118 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "Se tiñe de dorado: El Team Para Chile sumó dos oro en el atletismo de los Juegos Parapanamericanos Juveniles";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              Se tiñe de dorado: El Team Para Chile sumó dos oro en el atletismo
+              de los Juegos Parapanamericanos Juveniles
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/GustavoBravo.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Gustavo Bravo</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Deportistas.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Los nacionales se tiñen de dorado. Sigue la acción en los Juegos
+              Parapanamericanos Juveniles, donde esta jornada, el
+              <strong>Team Para Chile</strong> se lució en el estreno del atletismo.
+            </p>
+            <p>
+              Hasta el día de ayer 02/11, la delegación nacional solo sumaba un
+              oro, gracias a Cristóbal García en la clase 10 del para tenis de
+              mesa. No obstante, eso cambió en el inicio de la semana.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Dos nuevos oros para el Team Para Chile
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              El estreno del atletismo en la pista del estadio Mario Recordón
+              trajo grandes noticias para el equipo chileno. Una de estas es la
+              <strong
+                >medalla de oro de María Jesús Lara en los 100 metros en la
+                clase T47.</strong
+              >
+            </p>
+            <p>
+              Pero esta medalla no fue la única,
+              <strong
+                >Alexander Salas también consiguió el oro, en los 100 metros
+                varoniles de esta misma categoría.</strong
+              >
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Alexandar Salas y el nuevo oro para el Team Para Chile
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                Tras la victoria, Salas contó que “estoy feliz por esta
+                victoria.
+                <strong
+                  >Estaba nervioso al principio, pero se me pasaron. Fue todo
+                  muy rápido. Escuchaba a mi familia, pero yo solo miré para
+                  adelante corriendo“.</strong
+                >
+              </p>
+            </div>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

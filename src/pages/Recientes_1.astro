@@ -1,0 +1,162 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "PSG vs. Bayern Múnich: Horario, posibles XI y dónde ver por TV y streaming la Champions League";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              PSG vs. Bayern Múnich: Horario, posibles XI y dónde ver por TV y
+              streaming la Champions League
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/FabianCarvajal.png"
+              alt="Avatar Sebastian Cornejo"
+            />
+            <div>
+              <p class="font-semibold text-white">Fabían Carvajal</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 03/11/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Bayern_psg_1.png"
+              alt="Brayan Cortes celebrando"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              <strong>París Saint-Germain</strong> protagonizará un emocionante duelo
+              por la
+              <strong>cuarta fecha de Champions League</strong> ante
+              <strong>Bayern Múnich</strong>, siendo uno de los duelos más
+              emocionantes en lo que va de certamen.
+            </p>
+            <p>
+              Ambos conjuntos vienen
+              <strong>invictos en Champions</strong> y en un buen momento a nivel
+              local en sus respectivas ligas. Aunque los Bávaros están causando estragos
+              en Bundesliga con la
+              <strong>destacada delantera</strong> que conformó Vincent Kompany.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            PSG quiere mantener su invicto en Champions League
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              En cuanto al certamen europeo más grande del mundo, el vigente
+              campeón ha cosechado importantes y avasalladoras victorias en los
+              tres partidos que ha disputado, goleando
+              <strong>4-0 al Atalanta</strong> en su debut, ganándole con suplentes
+              a un sólido
+              <strong>Barcelona 2-1</strong> y humillando a
+              <strong>Bayer Leverkusen 7-2</strong> la fecha pasada.
+            </p>
+            <p>
+              Relacionado a los jugadores del cuadro francés,
+              <strong
+                >tanto Hakimi como Nuno Mendes han sido los monarcas de ambas
+                bandas</strong
+              >, con un juego muy físico y técnico al mismo tiempo, siendo uno
+              de los principales factores de ataque de
+              <strong>Luis Enrique</strong>. Además, cuenta con la positiva
+              racha goleadora de delanteros como
+              <strong>Désiré Doué, Goncalo Ramos y Khvicha Kvaratskhelia</strong
+              >
+              , todos con dos anotaciones en lo que va de Champions.
+            </p>
+            <p>
+              A pesar de eso,
+              <strong
+                >Désrié Doue se perderá el vital encuentro debido a una lesión</strong
+              >, teniendo que jugar en su lugar, suplentes como Mayulu o
+              Barcola. Aunque gracias a los laterales y al despliegue de juego
+              de Vitinha, PSG seguirá imponiendo el ataque ante los Bávaros.
+            </p>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Posibles formaciones PSG vs. Bayern Múnich
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>PSG:</strong> Lucas Chevalier; Nuno Mendes, Willian Pacho,
+                Marquinhos, Hakimi; Vitinha, Zaire-Emery, Joao Neves; Bradley Barcola,
+                Senny Mayulu y Khvicha Kvaratskhelia.
+              </p>
+              <p>
+                <strong>Bayern Múnich:</strong> Manuel Neuer; Konrad Lamier, Dayot
+                Upamecano, Jonathan Tah, Sacha Boey; Leon Goretzka, Joshua Kimmich;
+                Luis Díaz, Serge Gnabry, Michael Olise; y Harry Kane.
+              </p>
+            </div>
+
+            <h2
+              class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+            >
+              Horario y dónde ver por TV y streaming la Champions
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <p>
+                <strong>ESTADIO</strong>: Parque de los Príncipes, Francia
+              </p>
+              <p>
+                <strong>FECHA</strong>: martes 4 de noviembre
+              </p>
+              <p>
+                <strong>HORA</strong>: 17:00 horas
+              </p>
+              <p>
+                <strong>TV</strong>: ESPN Premium
+              </p>
+              <p>
+                <strong>STREAMING</strong>: Disney+
+              </p>
+            </div>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>

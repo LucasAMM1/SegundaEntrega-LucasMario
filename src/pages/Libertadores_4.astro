@@ -1,0 +1,109 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderComponents from "../components/HeaderComponents.astro";
+import FooterComponents from "../components/FooterComponents.astro";
+import ArtDest from "../components/ArtDest.astro";
+import "../styles/global.css";
+import { Image } from "astro:assets";
+const pageTitle =
+  "“Incansable, actuación brillante”: Prensa brasileña se rindió ante Erick Pulgar por paso de Flamengo a final de Libertadores";
+---
+
+<Layout title={pageTitle}>
+  <HeaderComponents />
+
+  <div class="bg-slate-800 text-slate-100">
+    <div class="container mx-auto p-4 md:p-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <main class="lg:col-span-2">
+          <div class="mb-4 p-4 rounded-md">
+            <h1 class="text-3xl md:text-4xl font-bold uppercase text-white">
+              “Incansable, actuación brillante”: Prensa brasileña se rindió ante
+              Erick Pulgar por paso de Flamengo a final de Libertadores
+            </h1>
+          </div>
+
+          <div class="flex items-center space-x-3 my-6">
+            <img
+              class="w-12 h-12 rounded-full object-cover"
+              src="../../public/SebastianCornejo.png"
+              alt="Avatar Nicolás Indo"
+            />
+            <div>
+              <p class="font-semibold text-white">Sebastián Cornejos</p>
+              <p class="text-sm text-gray-400">
+                Verificado por: Equipo PrensaFútbol
+              </p>
+              <p class="text-sm text-gray-400">
+                Última actualización: 30/10/2025
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <img
+              class="w-full rounded-lg"
+              src="../../public/Racing_Flamengo.png"
+              alt="Dario Osorio Gol"
+            />
+          </div>
+
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Con una gran resistencia física en Argentina, <strong
+                >Flamengo</strong
+              > firmó un empate sin goles en su visita a Racing y se clasificó a
+              la final de Copa Libertadores 2025.
+              <strong>Erick Pulgar fue titular</strong> y una de <strong
+                >las principales figuras del gigante brasileño</strong
+              >, rendimiento que no pasó desapercibido.
+            </p>
+            <p>
+              Tras dejar atrás una larga lesión, el mediocampista chileno volvió
+              con todo a la titularidad y fue una de las buenas figuras de la
+              llave de semis.
+            </p>
+          </div>
+
+          <h2
+            class="text-2xl md:text-3xl font-bold uppercase text-white mt-8 mb-4"
+          >
+            Prensa brasileña se rinde ante Erick Pulgar
+          </h2>
+
+          <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+            <p>
+              Como después de cada partido, <strong>Globo Esporte</strong> de Brasil
+              calificó el rendimiento de los jugadores de Flamengo ante Racing. <strong
+                >Erick Pulgar fue lejos de los mejores evaluados en el Mengao</strong
+              >, con calificación de 8.0 por parte del medio y un 8.8 en opinión
+              de los hinchas.
+            </p>
+            <p>
+              <strong
+                >“Tuvo una actuación brillante en el partido y en las disputas
+                por recuperar el balón ante el Racing. Ha estado incansable”</strong
+              >, señaló el medio brasileño por el desempeño del volante.
+            </p>
+            <p>
+              Erick Pulgar la está rompiendo en el mediocampo del Fla, al punto
+              que el flamante refuerzo Jorginho ha pasado a segundo plano. El
+              equipo del antofagastino ya está en la final de Libertadores,
+              esperando rival de la llave entre Liga de Quito y Palmeiras, que
+              los ecuatorianos ganan 3-0.
+            </p>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-200">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </main>
+
+        <aside>
+          <ArtDest />
+        </aside>
+      </div>
+    </div>
+  </div>
+  <FooterComponents />
+</Layout>
